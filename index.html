@@ -4,24 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Favour, will you be my Valentine? ❤️</title>
-  <!-- Handwritten font (with graceful fallbacks if offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Favour, will you be my Valentine?" />
+  <meta property="og:description" content="A little something special, with confetti, hearts, and a countdown to Feb 14." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dnlokn.github.io/valentine-for-favour/" />
+  <meta property="og:image" content="https://dnlokn.github.io/valentine-for-favour/preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Favour, will you be my Valentine?" />
+  <meta name="twitter:description" content="A little something special, with confetti, hearts, and a countdown to Feb 14." />
+  <meta name="twitter:image" content="https://dnlokn.github.io/valentine-for-favour/preview.png" />
 </head>
 <body>
-  <!-- Floating hearts layer -->
   <div id="hearts" class="hearts" aria-hidden="true"></div>
-
-  <!-- Decorative soft background blotches -->
   <div class="background-blush" aria-hidden="true"></div>
 
   <main class="card" role="dialog" aria-labelledby="title" aria-describedby="subtitle">
     <h1 id="title" class="handwritten">Favour, will you be my Valentine? ❤️</h1>
     <p id="subtitle">I made this little page just for you. Because you make my world brighter. ✨</p>
 
-    <!-- Countdown to Valentine's Day -->
     <section class="countdown" aria-label="Countdown to Valentine's Day">
       <div class="tiles" role="group" aria-label="Time remaining">
         <div class="tile"><span id="dd">00</span><small>Days</small></div>
@@ -42,7 +51,6 @@
 
   <div id="toast" role="status" aria-live="polite" class="toast hidden">Yay! You said YES! 🎉</div>
 
-  <!-- Confetti canvas for "Yes" action -->
   <canvas id="confetti" class="confetti"></canvas>
 
   <script src="script.js"></script>
